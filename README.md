@@ -1,4 +1,5 @@
 <div align="center">
+<img width="1672" height="941" alt="Easy Web 2 Android App Banner" src="https://github.com/user-attachments/assets/9cc27447-f5be-4edf-849b-8ef0f8a8e31c" />
 
 # Easy Web 2 Android App
 
